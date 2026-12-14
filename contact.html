@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | Karthik Mogaveera</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="site-header">
+        <nav class="nav container">
+
+            <a class="brand" href="index.html">
+                Karthik Mogaveera<span>.</span>
+            </a>
+
+            <button class="menu-toggle" aria-label="Toggle navigation">
+                ☰
+            </button>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="resume.html">Resume</a>
+                <a href="biodata.html">Bio Data</a>
+                <a class="active" href="contact.html">Contact</a>
+            </div>
+
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container page section">
+
+        <p class="eyebrow">LET'S CONNECT</p>
+
+        <h1>Contact Me</h1>
+
+        <p class="section-intro">
+            Have a question or want to work together?
+            Send me a message using the form below.
+        </p>
+
+        <div class="contact-layout">
+
+            <!-- Contact Details -->
+            <section class="card">
+
+                <h2>Contact Details</h2>
+
+                <p>
+                    <strong>Email</strong><br>
+                    <a class="text-link"
+                       href="mailto:karthikmogaveer017@gmail.com">
+                        karthikmogaveer017@gmail.com
+                    </a>
+                </p>
+
+                <p>
+                    <strong>Phone</strong><br>
+                    +91 8123286942
+                </p>
+
+                <p>
+                    <strong>Location</strong><br>
+                    Kundapura, India
+                </p>
+
+            </section>
+
+            <!-- Contact Form -->
+            <form class="card contact-form"
+                  id="contactForm"
+                  action="https://formspree.io/f/xgayadpa"
+                  method="POST">
+
+                <h2>Send Me a Message</h2>
+
+                <label for="name">Your Name</label>
+
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your name"
+                    required>
+
+                <label for="email">Email Address</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required>
+
+                <label for="message">Your Message</label>
+
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    placeholder="Write your message here..."
+                    required></textarea>
+
+                <input
+                    type="hidden"
+                    name="_subject"
+                    value="New Message from Karthik's Portfolio">
+
+                <button class="btn" type="submit">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+        <p class="notice">
+            Your message will be sent securely through Formspree
+            to the email address registered with the form.
+        </p>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            © <span id="year"></span> Karthik Mogaveera
+        </div>
+    </footer>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
